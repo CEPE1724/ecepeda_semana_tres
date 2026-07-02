@@ -27,4 +27,4 @@ Thumbs.db
 
 # Docker
 docker-compose.override.yml
-README.md
+README_EC.md
